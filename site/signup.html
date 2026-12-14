@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись на курс — LinguaPro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" aria-label="LinguaPro"></a>
+      
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню">☰</button>
+      
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="courses.html" class="nav__link">Курсы</a>
+        <a href="signup.html" class="nav__link active">Запись</a>
+      </nav>
+
+      <a href="signup.html" class="btn btn--cta">Записаться на курс</a>
+    </div>
+  </header>
+
+  <main class="container signup-page">
+    <h1 class="signup-title">Записывайтесь</h1>
+
+    <form class="signup-form" id="signupForm">
+      <div class="form-row">
+        <label for="fio">ФИО</label>
+        <input type="text" id="fio" name="fio" required placeholder="Иванов Иван Иванович">
+      </div>
+
+      <div class="form-row">
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" name="phone" required placeholder="+7 (900) 000-00-00">
+      </div>
+
+      <div class="form-row">
+        <label for="email">email</label>
+        <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+      </div>
+
+      <div class="form-row">
+        <label for="courseSelect">выбор курса</label>
+        <select id="courseSelect" name="course" required>
+          <option value="Английский">Английский · Общий</option>
+          <option value="Испанский">Испанский · Разговорный</option>
+          <option value="Немецкий">Немецкий · Интенсив</option>
+          <option value="Французский">Французский · С нуля</option>
+        </select>
+      </div>
+
+      <div class="form-row form-row--consent">
+        <div class="form-spacer"></div>
+        <label class="consent-box">
+          <input type="checkbox" id="consent" required>
+          <span>Согласие на обработку персональных данных</span>
+        </label>
+      </div>
+
+      <div class="form-submit">
+        <button type="submit" class="btn btn--submit">Записаться</button>
+      </div>
+
+      <p class="form-status" id="formStatus"></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>+7(900) 000-00-00</span>
+      <span>info@linguapro.ru</span>
+      <strong>г. Москва, ул. Большая Грузинская, д. 7,</strong>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
